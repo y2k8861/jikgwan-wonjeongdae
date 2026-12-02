@@ -1,0 +1,6 @@
+package com.jikgwan.notification;
+
+public enum NotificationType {
+    APPLICATION_RECEIVED, APPLICATION_ACCEPTED, APPLICATION_REJECTED,
+    POST_CANCELED, GAME_CANCELED, REVIEW_REQUEST, GAME_REMINDER
+}
